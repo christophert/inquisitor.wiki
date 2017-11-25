@@ -17,5 +17,5 @@ Please contact the creators of Inquisitor if you have any questions.
   ##### github: @christophert
   ##### email: ctt1414@g.rit.edu
 * ##### Alexandria Lunderman 
-  #####github: @alexlunderman
-  #####email: aml5666@g.rit.edu 
+  ##### github: @alexlunderman
+  ##### email: aml5666@g.rit.edu 
