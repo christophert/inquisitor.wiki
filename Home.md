@@ -14,8 +14,8 @@ If you would like to contribute to the Inquisitor project fork the main branch a
 ## Contact
 Please contact the creators of Inquisitor if you have any questions. 
 * Christopher Tran 
-  github: @christophert
-  email: ctt1414@g.rit.edu
+  \n github: @christophert
+  \n email: ctt1414@g.rit.edu
 * Alexandria Lunderman 
-  github: @alexlunderman
-  email: aml5666@g.rit.edu 
+  \n github: @alexlunderman
+  \n email: aml5666@g.rit.edu 
