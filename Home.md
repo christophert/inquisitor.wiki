@@ -11,6 +11,8 @@ ntopng requires Ubuntu 16.04LTS or Debian 9 in order to utilize it's binary pack
 5. Visit nBox configuration and enable ntopng: `http://[IP OF UBUNTU BOX]/ntop-bin/config_ntopng.cgi`
 6. Visit ntopng and ensure that it is pulling traffic: `https://[IP OF UBUNTU BOX]:3000`
 
+**In order to make use of full functionality, you must contact the vendor at education@ntop.org for an Enterprise ntopng license. This only applies if you are an educator or belong to an educational institution.**
+
 ### Workstation setup
 You will need some dependencies for the system to function properly. This is a Python 2.7.x program.
 1. Installing the following packages:
