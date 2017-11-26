@@ -10,13 +10,23 @@ ntopng requires Ubuntu 16.04LTS or Debian 9 in order to utilize it's binary pack
 6. Visit ntopng and ensure that it is pulling traffic: `https://[IP OF UBUNTU BOX]:3000`
 
 #### Workstation setup
-You will need some dependencies for the system to function properly.
+You will need some dependencies for the system to function properly. This is a Python 2.7.x program.
 1. Installing the following packages:
-`apt-get install nmap python`
+`apt-get install nmap python python-pip`
+
+#### Inquisitor Setup
+2. Clone the repository
+`git clone https://github.com/christophert/inquisitor
+cd inquisitor
+3. Install python requirements globally
+`sudo pip install -r requirements.txt`
+4. Execute the backend base
+`sudo python main.py`
+5. Make a request to `http://localhost:5000/api/start_scan_thread` to start periodic scanning of OS fingerprints.
+
 
 ## Getting Started 
-1. Chris will add information on how to run ntopng stuff
-2. To view your online web app go to: https://people.rit.edu/ddp8230/alexProj/index.html
+1. To view your online web app go to: https://people.rit.edu/ddp8230/alexProj/index.html
 
 ## Contribute 
 If you would like to contribute to the Inquisitor project fork the main branch and submit pull requests to @BillStackpole. 
