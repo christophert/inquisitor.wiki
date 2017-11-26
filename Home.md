@@ -1,8 +1,18 @@
 # Welcome to the Inquisitor wiki!
 ## Download/Install
-1. To download Inquisitor download zip file
-2. Extract zip to desired location
-3. Run Inquisitor executable 
+### ntopng Setup
+ntopng requires Ubuntu 16.04LTS or Debian 9 in order to utilize it's binary packages.
+1. Download Ubuntu 16.04LTS Server
+2. Download the ntopng package using curl/wget: `wget http://apt.ntop.org/16.04/all/apt-ntop.deb`
+3. Install ntopng respository package: `dpkg -i apt-ntop.deb`
+4. Install ntopng and associated service packages: `apt-get update;apt-get install pfring nprobe ntopng ntopng-data n2disk cento`
+5. Visit nBox configuration and enable ntopng: `http://[IP OF UBUNTU BOX]/ntop-bin/config_ntopng.cgi`
+6. Visit ntopng and ensure that it is pulling traffic: `https://[IP OF UBUNTU BOX]:3000`
+
+#### Workstation setup
+You will need some dependencies for the system to function properly.
+1. Installing the following packages:
+`apt-get install nmap python`
 
 ## Getting Started 
 1. Chris will add information on how to run ntopng stuff
